@@ -26,7 +26,7 @@
 
 ## 🏢 Quiénes somos
 
-**ZEWS** es una agencia digital costarricense especializada en **diseño web, SEO técnico, marketing digital y automatización con inteligencia artificial**. Ayudamos a empresas en Costa Rica, Estados Unidos, Panamá y Honduras a crecer en el entorno digital con soluciones a medida, escalables y orientadas a resultados.
+**ZEWS** es una agencia digital costarricense especializada en **diseño web, SEO técnico, marketing digital y automatización con inteligencia artificial**. Con más de 20 años en el mercado y proyectos confirmados en más de 9 países, ayudamos a empresas a crecer en el entorno digital con soluciones a medida, escalables y orientadas a resultados.
 
 Trabajamos bajo estándares de la industria, documentación oficial de cada tecnología y metodologías probadas. No vendemos plantillas, construimos ecosistemas digitales.
 
@@ -97,26 +97,25 @@ Figma · Adobe Photoshop · Adobe Illustrator
 
 ## 🌍 Presencia internacional
 
-Hemos desarrollado proyectos digitales para clientes en:
+Con proyectos confirmados en más de 9 países, operamos 100% remoto con resultados locales.
 
-- 🇨🇷 **Costa Rica** — Mercado principal
-- 🇺🇸 **Estados Unidos** — Negocios hispanos y bilingües
-- 🇵🇦 **Panamá** — Sector financiero y servicios
-- 🇭🇳 **Honduras** — Retail y pymes
+### Centroamérica & Caribe
+- 🇨🇷 **Costa Rica** — Mercado principal · San José, Alajuela, Heredia, Cartago, Limón, Puntarenas, Guanacaste
+- 🇵🇦 **Panamá** — Ciudad de Panamá, David (Chiriquí), Zona Libre de Colón
+- 🇭🇳 **Honduras** — Tegucigalpa
+- 🇸🇻 **El Salvador** — San Salvador
 
----
+### Norteamérica
+- 🇺🇸 **Estados Unidos** — Atlanta (GA), California (LA / Orange County), Connecticut, New Jersey, New York
 
-## 📊 GitHub Stats
+### Europa & África
+- 🇪🇸 **España** — Málaga
+- 🇲🇦 **Marruecos** — Tánger
 
-<div align="center">
-
-<!-- Reemplazar "zewsweb" con el username real de la organización en GitHub -->
-
-![GitHub Org Stats](https://github-readme-stats.vercel.app/api?username=zewsweb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zewsweb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-</div>
+### Sudamérica
+- 🇧🇷 **Brasil**
+- 🇨🇴 **Colombia**
+- 🇺🇾 **Uruguay** — Montevideo
 
 ---
 
